@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Thisha Sampath. Full-stack engineer building research, AI and privacy tools. VIT Chennai, class of 2028.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#12304a"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity=".07"/></pattern>
+  </defs>
+  <style>
+    text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+    .t{stroke-dasharray:900;stroke-dashoffset:900;animation:d 4s ease-out forwards}
+    .b{animation-delay:.6s}.c{animation-delay:1.2s}
+    @keyframes d{to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){.t{animation:none;stroke-dashoffset:0}}
+  </style>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path class="t" stroke="#38bdf8" d="M830 230l22-34 26 14 18-46 30 20 24-52 28 26 20-44 34 18 22-50 30 22 24-34"/>
+    <path class="t b" stroke="#34d399" d="M850 120l24 22 20-30 28 36 26-20 18 40 32-14 20 34 30-24 26 30 28-12 20 24"/>
+    <path class="t c" stroke="#fbbf24" d="M900 60l14 18-22 10 20 16-16 14 24 6-14 18 22-4-6 20"/>
+  </g>
+  <g><circle cx="1108" cy="68" r="7" fill="#38bdf8"/><circle cx="1122" cy="202" r="7" fill="#34d399"/><circle cx="922" cy="158" r="7" fill="#fbbf24"/></g>
+  <text x="64" y="128" font-size="62" font-weight="700" fill="#f8fafc">Thisha Sampath</text>
+  <text x="66" y="178" font-size="27" fill="#bae6fd">Full-stack engineer. Research, AI and privacy tools.</text>
+  <text x="66" y="222" font-size="21" fill="#94a3b8">B.Tech CSE, VIT Chennai, class of 2028</text>
+</svg>
