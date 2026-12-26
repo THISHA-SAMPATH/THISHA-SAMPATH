@@ -3,7 +3,6 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/thisha-sampath-38a15423b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:thishasampath@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge" alt="Email"></a>
-<a href="https://smart-tiruppur.vercel.app/map"><img src="https://img.shields.io/badge/Live_map_demo-0F766E?style=for-the-badge" alt="Live map demo"></a>
 </p>
 
 I train models, test whether they really work, and build the apps around them. So far that covers breast-ultrasound imaging, wheelchair navigation in simulation, molecule tracking and private browsing.
