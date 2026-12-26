@@ -60,9 +60,9 @@ I train models, test whether they really work, and build the apps around them. S
 
 ## How I work
 
-- **Beat something simple first.** I compare my research models with a basic rule or a plain baseline.
-- **Test on data the model has never seen.** I check for leaked and duplicate data, and give ranges, not just one number.
-- **Publish the failures.** The quantum kernel lost to classical ones, ChairGuide's neural network was no better than a simple rule, and both results are in the READMEs.
+- **Start with a baseline.** A model has to beat a simple method before I use it. ChairGuide's neural network didn't clearly beat a simple rule, so I kept it out of the app.
+- **Test on unseen data.** I tested my ultrasound model on 1,875 scans from a different dataset, and checked the training data for duplicates. 174 of its 780 images were extra copies.
+- **Report what I find.** My READMEs give the limits and the results that didn't work, so anyone can check the numbers.
 
 ## AI and machine learning skills
 
